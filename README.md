@@ -2,6 +2,8 @@
 
 Nearly 3 years of experience across Hardware-in-the-Loop (HIL) platforms, embedded C firmware, autonomous marine robotics, and automation. Based in Brazil (`GMT-3`), collaborating globally.
 
+---
+
 ### Skills
 
 ![Embedded C](https://img.shields.io/badge/Embedded%20C-161B22?style=flat-square&logo=c&logoColor=white)
@@ -34,10 +36,13 @@ Nearly 3 years of experience across Hardware-in-the-Loop (HIL) platforms, embedd
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-161B22?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-161B22?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-161B22?style=flat-square&logo=anthropic&logoColor=white)
+
+---
+
 <details>
-<summary><i>A brief note on craft</i></summary>
+<summary><i>When the test passes locally but fails on real hardware</i></summary>
 <br>
-Whether writing a C driver for a microcontroller or reading a three-page short story, the goal is rarely complexity — it is removing everything unnecessary until only what matters remains.
+<img src="./assets/jim.gif" width="260" alt="Jim Halpert looking at the camera" />
 </details>
 
 ---
