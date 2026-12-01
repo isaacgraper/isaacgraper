@@ -1,6 +1,6 @@
-**SDET** & **Embedded Firmware Developer** at [Whirlpool](https://www.whirlpool.com.br/) in **Brazil**.
+<img src="./assets/jim.gif" width="full" alt="Jim Halpert looking at the camera" />
 
-Nearly 3 years of experience across Hardware-in-the-Loop (HIL) platforms, embedded C firmware, autonomous marine robotics, and automation. Based in Brazil (`GMT-3`), collaborating globally.
+SDET and Embedded Firmware Developer at [Whirlpool](https://www.whirlpool.com.br/) in Brazil. Nearly 3 years of experience across Hardware-in-the-Loop (HIL) platforms, embedded C firmware, autonomous marine robotics, and automation, based in Brazil (GMT-3) and collaborating globally.
 
 ---
 
@@ -36,14 +36,6 @@ Nearly 3 years of experience across Hardware-in-the-Loop (HIL) platforms, embedd
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-161B22?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-161B22?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-161B22?style=flat-square&logo=anthropic&logoColor=white)
-
----
-
-<details>
-<summary><i>When the test passes locally but fails on real hardware</i></summary>
-<br>
-<img src="./assets/jim.gif" width="260" alt="Jim Halpert looking at the camera" />
-</details>
 
 ---
 
