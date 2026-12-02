@@ -2,7 +2,7 @@
 
 I'm a Software Development Engineer in Test and embedded firmware developer at [Whirlpool](https://www.whirlpool.com.br/). For nearly three years I've worked across Hardware-in-the-Loop benches, embedded C on Renesas RX, autonomous marine robotics, and test automation. Based in Brazil (GMT-3), collaborating globally.
 
-Readers of nonsense and test engineering related topics: I keep a [journal](https://isaacgraper.github.io) of nonsense fiction, philosophy and some unfinished things.
+Readers of nonsense and test engineering(or whatever) related topics: I keep a [journal](https://isaacgraper.github.io) of nonsense fiction, philosophy and some unfinished things.
 
 ---
 
